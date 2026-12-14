@@ -25,10 +25,3 @@ O arquivo [`prompt-guardduty.md`](./prompt-guardduty.md) contém um prompt estru
   4. Ações de contenção separadas entre reversíveis e irreversíveis (com análise de impacto);
   5. Pendências necessárias para encerramento do caso.
 * **Guardrails anti-alucinação:** proíbe inventar IDs de instância, IPs, regiões ou regras de Security Group, exigindo que a IA pergunte antes de concluir quando faltarem dados.
-
----
-
-## 👤 Autor
-
-**Julian Domeneghini**  
-GitHub: [@juliandomeneghini](https://github.com/juliandomeneghini) 
